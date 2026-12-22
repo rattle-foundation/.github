@@ -10,4 +10,4 @@ Rattle is a language that looks like Rust and lets you prove what a function pro
 
 **Join in:** pick a [good first issue](https://github.com/rattle-foundation/rattle/labels/good%20first%20issue), or say hello on [Discord](https://discord.gg/AAUDYuWYb2). [How we decide](https://github.com/rattle-foundation/rattle/blob/main/GOVERNANCE.md): a core team, by majority, in the open.
 
-We are a group of volunteers and not a registered foundation.
+We are a group of volunteers and not a registered foundation. The project is based on Anthropic's Rattle, and it is not affiliated with or endorsed by Anthropic.
