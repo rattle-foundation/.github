@@ -1,6 +1,6 @@
-# Rattle
+<h1><a href="https://rattle-foundation.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rattle-foundation/.github/main/profile/logo-dark.svg"><img src="https://raw.githubusercontent.com/rattle-foundation/.github/main/profile/logo.svg" width="240" alt="Rattle"></picture></a></h1>
 
-**Write it like Rust. Prove that it works.**
+**Write it like Rust. Prove that it works.** See [the website](https://rattle-foundation.github.io/).
 
 Rattle is a language that looks like Rust and lets you prove what a function promises, for every input. We build its core first: the compiler, the language, the proofs and the library. Everything else comes after that.
 
